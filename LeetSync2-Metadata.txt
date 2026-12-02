@@ -59,3 +59,4 @@
 846-hand-of-straights|Medium|1795026600000
 3411-maximum-subarray-with-equal-products|Easy|1795458600000
 3718-smallest-missing-multiple-of-k|Easy|1795717800000
+2091-removing-minimum-and-maximum-from-array|Medium|1796149800000
