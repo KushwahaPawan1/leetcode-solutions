@@ -60,3 +60,4 @@
 3411-maximum-subarray-with-equal-products|Easy|1795458600000
 3718-smallest-missing-multiple-of-k|Easy|1795717800000
 2091-removing-minimum-and-maximum-from-array|Medium|1796149800000
+3884-first-matching-character-from-both-ends|Easy|1796322600000
