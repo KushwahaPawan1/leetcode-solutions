@@ -62,3 +62,4 @@
 2091-removing-minimum-and-maximum-from-array|Medium|1796149800000
 3884-first-matching-character-from-both-ends|Easy|1796322600000
 3561-resulting-string-after-adjacent-removals|Medium|1796409000000
+4120-count-dominant-elements|Easy|1796581800000
