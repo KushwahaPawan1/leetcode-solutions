@@ -65,3 +65,4 @@
 4120-count-dominant-elements|Easy|1796581800000
 2256-minimum-average-difference|Medium|1796668200000
 628-maximum-product-of-three-numbers|Easy|1796754600000
+2295-replace-elements-in-an-array|Medium|1796841000000
