@@ -66,3 +66,4 @@
 2256-minimum-average-difference|Medium|1796668200000
 628-maximum-product-of-three-numbers|Easy|1796754600000
 2295-replace-elements-in-an-array|Medium|1796841000000
+1992-find-all-groups-of-farmland|Medium|1797273000000
