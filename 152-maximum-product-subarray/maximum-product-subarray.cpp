@@ -16,6 +16,5 @@ public:
             maxProd=max(maxProd,max(currMaxProd,currMinProd));
         }
         return maxProd;
-
     }
 };
