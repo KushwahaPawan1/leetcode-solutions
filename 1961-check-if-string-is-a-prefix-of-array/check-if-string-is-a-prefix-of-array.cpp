@@ -2,30 +2,38 @@
 class Solution {
 public:
     bool isPrefixString(string s, vector<string>& words) {
-        string ans = "";
+        int i = 0; // s string ka pointer
+        int j = 0; // words array ka pointer
 
-        // Words array ke elements ko ek-ek karke concatenate karenge
-        for(int i = 0; i < words.size(); i++) {
+        // Words array ke har word ko check karenge
+        for(int k = 0; k < words.size(); k++) {
 
-            // Current word ko ans string me add kar do
-            ans += words[i];
+            // Current word ke har character ko check karenge
+            for(int l = 0; l < words[k].size(); l++) {
 
-            // Agar ans exactly s ke equal ho gaya,
-            // iska matlab s, words array ka prefix hai
-            if(ans == s) {
-                return true;
+                // Agar s ke saare characters match ho chuke hain
+                // lekin words me abhi bhi characters bache hain
+                if(i >= s.size()) {
+                    return false;
+                }
+
+                // Dono strings ke current characters compare karo
+                if(s[i] != words[k][l]) {
+                    return false;
+                }
+
+                // Match hone par s ka pointer aage badhao
+                i++;
             }
 
-            // Agar ans ki length s se jyada ho gayi,
-            // toh ab ans kabhi bhi s ke equal nahi ho sakta
-            // Isliye directly false return kar do
-            if(ans.size() > s.size()) {
-                return false;
+            // Agar s ke saare characters match ho gaye
+            // toh check karo ki current word ke baad hi match complete hua
+            if(i == s.size()) {
+                return true;
             }
         }
 
-        // Agar saare words check karne ke baad bhi match nahi mila,
-        // toh s, words array ka prefix nahi hai
+        // Agar words khatam ho gaye aur s complete nahi hui
         return false;
     }
 };
