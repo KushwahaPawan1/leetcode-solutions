@@ -67,3 +67,4 @@
 628-maximum-product-of-three-numbers|Easy|1796754600000
 2295-replace-elements-in-an-array|Medium|1796841000000
 1992-find-all-groups-of-farmland|Medium|1797273000000
+1961-check-if-string-is-a-prefix-of-array|Easy|1797618600000
