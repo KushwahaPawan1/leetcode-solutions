@@ -69,3 +69,4 @@
 1992-find-all-groups-of-farmland|Medium|1797273000000
 1961-check-if-string-is-a-prefix-of-array|Easy|1797618600000
 18-4sum|Medium|1797791400000
+88-merge-sorted-array|Easy|1797791400000
