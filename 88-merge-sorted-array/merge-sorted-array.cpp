@@ -1,36 +1,27 @@
 class Solution {
 public:
     void merge(vector<int>& nums1, int m, vector<int>& nums2, int n) {
-        int i = 0;
-        int j = 0;
-        vector<int> ans; // Size empty rakhein taaki push_back kaam kare
+        int i = m - 1; // nums1 ka last valid element
+        int j = n - 1; // nums2 ka last element
+        int k = m + n - 1; // nums1 ka total last index
 
-        // Jab tak dono arrays mein elements hain, compare karke chota element dalein
-        while (i < m && j < n) {
-            if (nums1[i] < nums2[j]) {
-                ans.push_back(nums1[i]);
-                i++;
+        while (i >= 0 && j >= 0) {
+            if (nums1[i] > nums2[j]) {
+                nums1[k] = nums1[i]; // Bada element nums1 ke end mein rakha
+                i --;           // i ko peeche shift kiya
+                k --;           // k ko peeche shift kiya
             } else {
-                ans.push_back(nums2[j]);
-                j++;
+                nums1[k] = nums2[j]; // Bada element nums2 se mila, use end mein rakha
+                j --;           // j ko peeche shift kiya
+                k --;           // k ko peeche shift kiya
             }
         }
 
-        // Agar nums1 mein kuch elements bach gaye hain
-        while (i < m) {
-            ans.push_back(nums1[i]);
-            i++;
-        }
-
-        // Agar nums2 mein kuch elements bach gaye hain
-        while (j < n) {
-            ans.push_back(nums2[j]);
-            j++;
-        }
-
-        // Result ko wapas nums1 mein copy karein kyunki question yahi maangta hai
-        for (int k = 0; k < m + n; k++) {
-            nums1[k] = ans[k];
+        // Agar nums2 mein abhi bhi elements bache hain toh unhe copy karein
+        while (j >= 0) {
+            nums1[k] = nums2[j];
+            j --;
+            k --;
         }
     }
 };
