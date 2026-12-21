@@ -70,3 +70,4 @@
 1961-check-if-string-is-a-prefix-of-array|Easy|1797618600000
 18-4sum|Medium|1797791400000
 88-merge-sorted-array|Easy|1797791400000
+31-next-permutation|Medium|1797791400000
