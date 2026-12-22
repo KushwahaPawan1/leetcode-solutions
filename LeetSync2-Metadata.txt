@@ -71,3 +71,4 @@
 18-4sum|Medium|1797791400000
 88-merge-sorted-array|Easy|1797791400000
 31-next-permutation|Medium|1797791400000
+3545-minimum-deletions-for-at-most-k-distinct-characters|Easy|1797877800000
