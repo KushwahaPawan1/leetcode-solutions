@@ -72,3 +72,4 @@
 88-merge-sorted-array|Easy|1797791400000
 31-next-permutation|Medium|1797791400000
 3545-minimum-deletions-for-at-most-k-distinct-characters|Easy|1797877800000
+319-bulb-switcher|Medium|1798137000000
