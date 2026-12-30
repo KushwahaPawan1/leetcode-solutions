@@ -74,3 +74,4 @@
 3545-minimum-deletions-for-at-most-k-distinct-characters|Easy|1797877800000
 319-bulb-switcher|Medium|1798137000000
 128-longest-consecutive-sequence|Medium|1798223400000
+162-find-peak-element|Medium|1798569000000
